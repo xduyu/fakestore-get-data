@@ -1,15 +1,15 @@
 import Link from 'next/link'
 
 async function getUsers() {
-  const res = await fetch("https://jsonplaceholder.typicode.com/users");
+  const res = await fetch("https://jsonplaceholder.typicode.com/posts");
   return res.json();
 }
 
 export type User = {
-    name: string,
+    userId: number,
     id: number,
-    username: string,
-    email: string
+    title: string,
+    body: string
 }
 
 export default async function Page() {
@@ -20,7 +20,7 @@ export default async function Page() {
         {users?.map((el: User) => {
             return (
                 <li key={el.id}>
-                    <Link href={`/users/${el.id}`}>{el.name} | {el.email}</Link>
+                    <Link href={`/users/${el.id}`}>{el.title} | {el.body}</Link>
                 </li>
             )
         })}
