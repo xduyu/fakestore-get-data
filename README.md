@@ -14,9 +14,8 @@ A simple Next.js project using TypeScript and the App Router that displays:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/xduyu/get-user-users.git
-cd get-user-users
-````
+git clone https://github.com/xduyu/fakestore-get-data.git
+```
 
 2. Install dependencies:
 
@@ -30,15 +29,14 @@ npm install
 npm run dev
 ```
 
-4. Open [http://localhost:3000/users](http://localhost:3000/users) in your browser.
+4. Open [http://localhost:3000/products](http://localhost:3000/products) in your browser.
 
 ---
 
 ## Project Structure
 
-* `app/users/page.tsx` — users list page
-* `app/users/[id]/page.tsx` — user detail page
-* `src/types/user.ts` — TypeScript types for user data
+* `app/products/page.tsx` — products list page
+* `app/products/[id]/page.tsx` — product detail page
 
 ---
 
